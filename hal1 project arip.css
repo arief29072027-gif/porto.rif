@@ -1,0 +1,87 @@
+*,body{
+    margin: 0px;
+    padding: 0px;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navbar{
+    background-color: rgb(236, 161, 161);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    width: 100%;
+    position: flex;
+    top: 0;
+}
+.logo{
+    margin-left: 100px;
+}
+.logo h1{
+    font-size: 35px;
+    color: rgb(61, 28, 28);
+}
+.logo h1 span{
+    color: rgb(202, 50, 50);
+}
+.nav{
+    margin-right: 100px;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    margin-left: 40px;
+    list-style-type: none;
+    transition: 0.3s;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    transition: 0.3s;
+}
+nav ul li a:hover,
+nav ul li a:focus{
+    color: brown;
+}
+.halaman-1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.bunga{
+    padding: 15px;
+    margin: 10px 20px;
+    background-color: palevioletred;
+    box-shadow: 2px 5px 15px black;
+    border-radius: 20px;
+    display: inline-block;
+}
+.bunga img{
+    border-radius: 20px;
+}
+.bunga h1{
+    margin-top: 10px;
+}
+.bunga p{
+    margin-top: 5px;
+    font-style: italic;
+}
+.bunga button{
+    margin-top: 10px;
+    background-color: rgb(246, 239, 244);
+    color: rgb(175, 21, 126);
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border: none;
+    border-radius: 6px;
+    font-style: italic;
+    transition: 0.3s;
+}
+.bunga button:hover{
+    background-color: black;
+}
+
